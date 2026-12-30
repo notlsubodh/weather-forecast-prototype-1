@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilaspur Weather</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-container">
+
+        <h1 id="cityName">Weather in Bilaspur, India</h1>
+
+        <p id="date">Loading date...</p>
+
+        <!-- Weather icon comes from the API -->
+        <img id="weatherIcon" alt="Weather icon" hidden>
+
+        <h2 id="temperature">Loading temperature...</h2>
+
+        <p id="mainWeather">Loading weather...</p>
+        <p id="description"></p>
+
+        <hr>
+
+        <h3>Weather Details</h3>
+
+        <p>Pressure: <span id="pressure">--</span> hPa</p>
+
+        <p>Humidity: <span id="humidity">--</span>%</p>
+
+        <p>Wind Speed: <span id="windSpeed">--</span> m/s</p>
+
+        <p>Wind Direction: <span id="windDirection">--</span>°</p>
+
+        <hr>
+
+        <!-- Search another city -->
+        <form id="searchForm">
+            <input type="text" id="cityInput" placeholder="Enter city name">
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="message">Waiting for weather data...</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

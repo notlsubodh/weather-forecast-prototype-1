@@ -1,0 +1,64 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #252a35;
+    color: white;
+    margin: 0;
+    padding: 30px;
+}
+
+.weather-container {
+    background-color: #343b49;
+    max-width: 480px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+h1 {
+    color: #a8d5b5;
+    font-size: 26px;
+}
+
+h2 {
+    font-size: 38px;
+}
+
+#weatherIcon {
+    width: 100px;
+    height: 100px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+input {
+    padding: 12px;
+    width: 55%;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px 18px;
+    background-color: #8fbc9b;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b5dfc0;
+}
+
+hr {
+    border: 1px solid #596273;
+    margin: 20px 0;
+}
+
+#message {
+    color: #a8d5b5;
+}
